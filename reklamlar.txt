@@ -1,0 +1,29 @@
+{
+  "loop_interval_ms": 10000,
+  "ads": [
+    {
+      "id": 1,
+      "type": "image",
+      "media_url": "https://r.yedeklink.com/reklamlar/banner1.png](https://cdn.dribbble.com/userupload/28278224/file/original-f03004725755819f9e58feea7e324e31.gif",
+      "target_url": "https://siteniz.com/sponsor1"
+    },
+    {
+      "id": 2,
+      "type": "gif",
+      "media_url": "https://r.yedeklink.com/reklamlar/hareketli_reklam.gif](https://i.pinimg.com/originals/4a/24/2b/4a242b1af58a55c62deaf5a972622909.gif",
+      "target_url": "https://siteniz.com/sponsor2"
+    },
+    {
+      "id": 3,
+      "type": "youtube",
+      "media_url": "https://www.youtube.com/watch?v=-9yJUFu0aoA",
+      "target_url": "https://siteniz.com/youtube-sponsor"
+    },
+    {
+      "id": 4,
+      "type": "image",
+      "media_url": "https://r.yedeklink.com/reklamlar/kampanya3.jpg",
+      "target_url": "https://siteniz.com/indirim-kodu"
+    }
+  ]
+}
